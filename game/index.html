@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Ledger — a roguelike deckbuilder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="embers" aria-hidden="true"></canvas>
+<div id="app">
+  <header id="topbar">
+    <div class="brand"><span class="brand-mark">✦</span> EMBER LEDGER</div>
+    <div id="hud"></div>
+    <div class="top-actions">
+      <button id="btn-deck" class="chip-btn" title="View your deck (D)">▦ Deck <b id="deck-count">10</b></button>
+      <button id="btn-mute" class="chip-btn" title="Toggle sound (M)">♪</button>
+      <button id="btn-restart" class="chip-btn" title="Abandon run and start over">↺</button>
+    </div>
+  </header>
+  <main id="stage"></main>
+  <section id="handbar">
+    <div id="energy-orb" title="Energy: spend it to play cards"><span id="energy-num">3</span><small>energy</small></div>
+    <div id="pile-draw" class="pile" title="Draw pile"><b id="draw-count">0</b><small>draw</small></div>
+    <div id="hand"></div>
+    <div id="pile-discard" class="pile" title="Discard pile"><b id="discard-count">0</b><small>discard</small></div>
+    <button id="btn-end" title="End your turn (Space)">End Turn ▸</button>
+  </section>
+  <div id="toast" role="status"></div>
+  <div id="modal" class="hidden"><div id="modal-box"></div></div>
+</div>
+<script src="js/data.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>
